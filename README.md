@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/varunsharma0208/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/varunsharma0208/LeetCode/tree/master/1089-duplicate-zeros) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/varunsharma0208/LeetCode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
+| [1732-find-the-highest-altitude](https://github.com/varunsharma0208/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/varunsharma0208/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2256-minimum-average-difference](https://github.com/varunsharma0208/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3895-count-digit-appearances](https://github.com/varunsharma0208/LeetCode/tree/master/3895-count-digit-appearances) |
@@ -382,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/varunsharma0208/LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/varunsharma0208/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/varunsharma0208/LeetCode/tree/master/0724-find-pivot-index) |
+| [1732-find-the-highest-altitude](https://github.com/varunsharma0208/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [2256-minimum-average-difference](https://github.com/varunsharma0208/LeetCode/tree/master/2256-minimum-average-difference) |
 ## Breadth-First Search
 |  |
