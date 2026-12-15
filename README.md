@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/varunsharma0208/LeetCode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1732-find-the-highest-altitude](https://github.com/varunsharma0208/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/varunsharma0208/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [1992-find-all-groups-of-farmland](https://github.com/varunsharma0208/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/varunsharma0208/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3895-count-digit-appearances](https://github.com/varunsharma0208/LeetCode/tree/master/3895-count-digit-appearances) |
 ## Hash Table
@@ -343,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/varunsharma0208/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/varunsharma0208/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/varunsharma0208/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/varunsharma0208/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -395,10 +397,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/varunsharma0208/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/varunsharma0208/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/varunsharma0208/LeetCode/tree/master/0226-invert-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/varunsharma0208/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/varunsharma0208/LeetCode/tree/master/0867-transpose-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/varunsharma0208/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 ## Trie
 |  |
 | ------- |
