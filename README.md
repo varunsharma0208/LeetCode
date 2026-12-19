@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/varunsharma0208/LeetCode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1732-find-the-highest-altitude](https://github.com/varunsharma0208/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/varunsharma0208/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/varunsharma0208/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/varunsharma0208/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/varunsharma0208/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3895-count-digit-appearances](https://github.com/varunsharma0208/LeetCode/tree/master/3895-count-digit-appearances) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0504-base-7](https://github.com/varunsharma0208/LeetCode/tree/master/0504-base-7) |
 | [0709-to-lower-case](https://github.com/varunsharma0208/LeetCode/tree/master/0709-to-lower-case) |
 | [1844-replace-all-digits-with-characters](https://github.com/varunsharma0208/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/varunsharma0208/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/varunsharma0208/LeetCode/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/varunsharma0208/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/varunsharma0208/LeetCode/tree/master/1089-duplicate-zeros) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/varunsharma0208/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String Matching
 |  |
 | ------- |
