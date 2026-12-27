@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2652-sum-multiples](https://github.com/varunsharma0208/LeetCode/tree/master/2652-sum-multiples) |
 | [3099-harshad-number](https://github.com/varunsharma0208/LeetCode/tree/master/3099-harshad-number) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/varunsharma0208/LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3894-traffic-signal-color](https://github.com/varunsharma0208/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/varunsharma0208/LeetCode/tree/master/3895-count-digit-appearances) |
 | [3908-valid-digit-number](https://github.com/varunsharma0208/LeetCode/tree/master/3908-valid-digit-number) |
 ## String
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/varunsharma0208/LeetCode/tree/master/0709-to-lower-case) |
 | [1844-replace-all-digits-with-characters](https://github.com/varunsharma0208/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/varunsharma0208/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3894-traffic-signal-color](https://github.com/varunsharma0208/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/varunsharma0208/LeetCode/tree/master/0415-add-strings) |
 | [0867-transpose-matrix](https://github.com/varunsharma0208/LeetCode/tree/master/0867-transpose-matrix) |
 | [3842-toggle-light-bulbs](https://github.com/varunsharma0208/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/varunsharma0208/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
