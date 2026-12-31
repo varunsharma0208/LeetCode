@@ -542,4 +542,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0705-design-hashset](https://github.com/varunsharma0208/LeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/varunsharma0208/LeetCode/tree/master/0706-design-hashmap) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/varunsharma0208/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
